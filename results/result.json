@@ -1,0 +1,17 @@
+{
+ "name": "i2i_pix2pix",
+ "group": "GEN",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, closer to the real image than the mean image",
+ "metric": "val L1 (0-1)",
+ "value": 0.1839,
+ "chance": 0.2324,
+ "first10_loss": 0.30588,
+ "last10_loss": 0.16365,
+ "gpu_h": 0.015,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-16 15:20",
+ "notes": "5027 train / 2981 val frames; steps 6000"
+}
